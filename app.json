@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Fight Score Live",
+    "slug": "fight-score-live",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fightscore.live"
+    },
+    "android": {
+      "package": "com.fightscore.live"
+    }
+  }
+}
